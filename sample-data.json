@@ -1,0 +1,9 @@
+{
+  "company": "Example Corp.",
+  "isFictional": true,
+  "note": "Fictional sample data for verifying EXG's public GitHub integration. It does not describe any real organization, customer, or measurement.",
+  "sampleMetrics": [
+    { "label": "visibilityScore", "value": 42 },
+    { "label": "citationCount", "value": 7 }
+  ]
+}
